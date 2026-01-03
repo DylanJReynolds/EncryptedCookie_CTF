@@ -1,0 +1,24 @@
+doctype html
+html
+  head
+    title= title
+  body
+    header
+      h1 Encryption CTF
+      if email
+        p Logged in as #{email} (#{role})
+      else
+        p Please log in
+    
+    nav
+      ul
+        if !email
+          li: a(href="/login") Login
+          li: a(href="/register") Register
+        else
+          li: a(href="/") Home
+          if role === "admin"
+            li: a(href="/admin") Admin
+          li: a(href="/logout") Logout
+
+    block content

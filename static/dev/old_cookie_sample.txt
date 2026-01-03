@@ -1,0 +1,5 @@
+Test ciphertext (Base64):
+Wh0dFApQ
+
+Plaintext was known to be:
+"role"

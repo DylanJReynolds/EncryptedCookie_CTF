@@ -1,0 +1,10 @@
+services:
+  server:
+    build:
+      context: .
+    environment:
+      NODE_ENV: production
+      FLAG: "flag{you_have_successfully_decrypted_the_cookie_and_escalated_your_privileges!}"
+      XOR_KEY: "xor"
+    ports:
+      - 9000:9000

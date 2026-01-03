@@ -1,0 +1,10 @@
+extends toplevel
+
+block content
+    h2 Welcome #{email}!
+    p Your role: #{role}
+
+    if role === 'admin'
+        a.btn(href="/admin") Go to Admin Dashboard
+    else
+        p Try to escalate your privileges to reach the admin dashboard.
